@@ -639,7 +639,13 @@
     "R",
     "W",
     "G"
-   ]
+   ],
+   "mock": {
+    "R": 7.5,
+    "L": 6,
+    "W": 5.5,
+    "S": 5
+   }
   },
   {
    "w": 3,
@@ -756,6 +762,16 @@
     "d": 8
    },
    "note": "Cambridge 20 Test 1 Listening, 30 Nov, 20/40; Parts 2-3: single 3/10, choose-two 5/10"
+  },
+  {
+   "id": "mock-07-RL",
+   "list": "mock",
+   "n": 7,
+   "item": {
+    "R": 30,
+    "L": 20
+   },
+   "note": "Mock 1 (29 Nov): Reading 30/40 = 7.0, Listening Cambridge 20 T1 20/40 = 5.5; W and S not taken"
   }
  ]
 }

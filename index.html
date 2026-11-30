@@ -1007,7 +1007,7 @@ option{background:#1A1513;color:#F4EFEB}
 (function(){
 'use strict';
 /* ---------- self-update: Telegram caches pages hard, so check version.json and reload with a fresh URL ---------- */
-const BUILD='2026-11-26.1';
+const BUILD='2026-11-30.1';
 (async()=>{try{
   const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
   const tried=(()=>{try{return sessionStorage.getItem('r75:upd');}catch(e){return null;}})();
@@ -2312,7 +2312,11 @@ let INBOX=[];
 function applyInbox(){
   if(!LOADOK||!INBOX.length)return;
   const seen=new Set((S.settings&&S.settings.inb)||[]);let ch=false;const lists=new Set();
-  for(const x of INBOX){if(!x||!x.id||seen.has(x.id)||!['qtr','wsc','mist'].includes(x.list))continue;
+  for(const x of INBOX){if(!x||!x.id||seen.has(x.id))continue;
+    if(x.list==='mock'&&x.n&&x.item){const mk='m'+pad(x.n),m=S.mocks[mk]||{},b={};
+      for(const k of Object.keys(x.item))if(m[k]===''||m[k]==null)b[k]=x.item[k];
+      S.mocks[mk]=Object.assign({},m,b);touch(mk);seen.add(x.id);ch=true;continue;}
+    if(!['qtr','wsc','mist'].includes(x.list))continue;
     S[x.list].push(Object.assign({},x.item,{ts:Date.now()+lists.size}));lists.add(x.list);seen.add(x.id);ch=true;}
   if(!ch)return;
   for(const l of lists)saveList(l);
