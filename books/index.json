@@ -772,6 +772,18 @@
     "L": 20
    },
    "note": "Mock 1 (29 Nov): Reading 30/40 = 7.0, Listening Cambridge 20 T1 20/40 = 5.5; W and S not taken"
+  },
+  {
+   "id": "mock-14-all",
+   "list": "mock",
+   "n": 14,
+   "item": {
+    "R": 29,
+    "L": 22,
+    "W": 5.5,
+    "S": 5
+   },
+   "note": "Mock 2 (6 Dec, paid mock at a centre): L 22/40=5.5, R 29/40=6.5, W 5.5, S 5.0, overall 5.5"
   }
  ]
 }
