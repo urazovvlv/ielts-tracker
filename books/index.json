@@ -546,6 +546,1146 @@
    "label": "Week 1 review with Claude → plan Week 2",
    "sub": "Which question types were hardest · what to change next week",
    "core": true
+  },
+  {
+   "k": "d15-l0",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "Mock 2 Listening'ini tahlil qilish (agar savollar bo'lsa)",
+   "sub": "30 daq · Har xatoga: L / W / E / A / C harfi — qaysi connected speech hodisasi",
+   "core": true
+  },
+  {
+   "k": "d15-l1",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "MCQ Trap · C19 T2 P3",
+   "sub": "25 daq · PDF'dagi navbatdagi qator",
+   "core": true
+  },
+  {
+   "k": "d15-l2",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C20 T4 P3",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d15-l3",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 2 · Act. 11–15",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d15-r0",
+   "days": [
+    15
+   ],
+   "sk": "R",
+   "label": "TFNG · Set 7",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d15-r1",
+   "days": [
+    15
+   ],
+   "sk": "R",
+   "label": "Completion · Sentence · Set 7",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d15-r2",
+   "days": [
+    15
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · so'z = so'z",
+   "core": true
+  },
+  {
+   "k": "d15-w0",
+   "days": [
+    15
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Table: raqamlarni guruhlash",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d15-w1",
+   "days": [
+    15
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Table",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d15-w2",
+   "days": [
+    15
+   ],
+   "sk": "W",
+   "label": "Task 1 · Table · 20 daq",
+   "sub": "25 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d15-s0",
+   "days": [
+    15
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Hayajon: vaqt yutish va o'zini tuzatish iboralari",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d15-s1",
+   "days": [
+    15
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "35 daq · Part 1: Weather · Cue card: A family member you admire",
+   "core": true
+  },
+  {
+   "k": "d15-s2",
+   "days": [
+    15
+   ],
+   "sk": "S",
+   "label": "Shadowing · BBC 6 Minute English",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d15-v0",
+   "days": [
+    15
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 13–14",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d15-x0",
+   "days": [
+    15
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Unit 6",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d15-x1",
+   "days": [
+    15
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d15-x2",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 7",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d15-x3",
+   "days": [
+    15
+   ],
+   "sk": "V",
+   "label": "Essential · Book 4 · Unit 19–21",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d15-x4",
+   "days": [
+    15
+   ],
+   "sk": "L",
+   "label": "Podcast · BBC · Oziq-ovqat",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d16-l0",
+   "days": [
+    16
+   ],
+   "sk": "L",
+   "label": "MCQ Trap · C19 T3 P2",
+   "sub": "25 daq · PDF'dagi navbatdagi qator",
+   "core": true
+  },
+  {
+   "k": "d16-l1",
+   "days": [
+    16
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C20 T1 P3",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d16-l2",
+   "days": [
+    16
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 2 · Act. 16–20",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d16-r0",
+   "days": [
+    16
+   ],
+   "sk": "R",
+   "label": "TFNG · Set 8",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d16-r1",
+   "days": [
+    16
+   ],
+   "sk": "R",
+   "label": "Completion · Notes · Set 8",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d16-r2",
+   "days": [
+    16
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · ibora = ibora",
+   "core": true
+  },
+  {
+   "k": "d16-w0",
+   "days": [
+    16
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Problem / solution essay",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d16-w1",
+   "days": [
+    16
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Problem / solution",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d16-w2",
+   "days": [
+    16
+   ],
+   "sk": "W",
+   "label": "Task 2 · Problem / solution · Atrof-muhit · 40 daq",
+   "sub": "45 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d16-s0",
+   "days": [
+    16
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Part 2: hikoyani 2 daqiqaga cho'zish",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d16-s1",
+   "days": [
+    16
+   ],
+   "sk": "S",
+   "label": "Voice mock Claude bilan · Part 1–3",
+   "sub": "15 daq · Claude ilovasida mikrofon · kamera yoqilgan, stol ortida",
+   "core": true
+  },
+  {
+   "k": "d16-s2",
+   "days": [
+    16
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "30 daq · Part 1: Music · Cue card: A city you would like to visit",
+   "core": true
+  },
+  {
+   "k": "d16-s3",
+   "days": [
+    16
+   ],
+   "sk": "S",
+   "label": "Shadowing · Band 9 Speaking · Part 1",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d16-v0",
+   "days": [
+    16
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 15–16",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d16-x0",
+   "days": [
+    16
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Unit 7",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d16-x1",
+   "days": [
+    16
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d16-x2",
+   "days": [
+    16
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 8",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d16-x3",
+   "days": [
+    16
+   ],
+   "sk": "V",
+   "label": "Essential · Book 4 · Unit 22–24",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d16-x4",
+   "days": [
+    16
+   ],
+   "sk": "L",
+   "label": "Podcast · BBC · Sayohat",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d17-l0",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "To'liq Listening test · pauzasiz",
+   "sub": "30 daq · Cambridge 17 Test 1 yoki ishlanmagan boshqa test · ballni Claude'ga",
+   "core": true
+  },
+  {
+   "k": "d17-l1",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "Tekshirish + xatolar tahlili",
+   "sub": "30 daq · Transcript bilan · har xatoga kod",
+   "core": true
+  },
+  {
+   "k": "d17-l2",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C20 T2 P2",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d17-r0",
+   "days": [
+    17
+   ],
+   "sk": "R",
+   "label": "TFNG · Set 9",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d17-r1",
+   "days": [
+    17
+   ],
+   "sk": "R",
+   "label": "Completion · Table · Set 9",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d17-r2",
+   "days": [
+    17
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · ibora = ibora",
+   "core": true
+  },
+  {
+   "k": "d17-w0",
+   "days": [
+    17
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Process: passive + ketma-ketlik",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d17-w1",
+   "days": [
+    17
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Process",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d17-w2",
+   "days": [
+    17
+   ],
+   "sk": "W",
+   "label": "Task 1 · Process · 20 daq",
+   "sub": "25 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d17-s0",
+   "days": [
+    17
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Part 3: fikr bildirish va solishtirish",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d17-s1",
+   "days": [
+    17
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "35 daq · Part 1: Reading · Cue card: A gift you gave someone",
+   "core": true
+  },
+  {
+   "k": "d17-s2",
+   "days": [
+    17
+   ],
+   "sk": "S",
+   "label": "Shadowing · BBC 6 Minute English",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d17-v0",
+   "days": [
+    17
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 17–18",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d17-x0",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 3 · Act. 1–5",
+   "sub": "30 daq",
+   "core": false
+  },
+  {
+   "k": "d17-x1",
+   "days": [
+    17
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Unit 8",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d17-x2",
+   "days": [
+    17
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d17-x3",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 9",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d17-x4",
+   "days": [
+    17
+   ],
+   "sk": "V",
+   "label": "Essential · Book 4 · Unit 25–27",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d17-x5",
+   "days": [
+    17
+   ],
+   "sk": "L",
+   "label": "Podcast · BBC · Fan",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d18-l0",
+   "days": [
+    18
+   ],
+   "sk": "L",
+   "label": "MCQ Trap · C19 T4 P2",
+   "sub": "25 daq · PDF'dagi navbatdagi qator",
+   "core": true
+  },
+  {
+   "k": "d18-l1",
+   "days": [
+    18
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C20 T3 P2",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d18-l2",
+   "days": [
+    18
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 3 · Act. 6–10",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d18-r0",
+   "days": [
+    18
+   ],
+   "sk": "R",
+   "label": "TFNG · Set 10",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d18-r1",
+   "days": [
+    18
+   ],
+   "sk": "R",
+   "label": "Completion · Sentence · Set 10",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d18-r2",
+   "days": [
+    18
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · ibora = ibora",
+   "core": true
+  },
+  {
+   "k": "d18-w0",
+   "days": [
+    18
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Two-part question essay",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d18-w1",
+   "days": [
+    18
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Two-part",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d18-w2",
+   "days": [
+    18
+   ],
+   "sk": "W",
+   "label": "Task 2 · Two-part · Shahar · 40 daq",
+   "sub": "45 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d18-s0",
+   "days": [
+    18
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Grammatik xilma-xillik (conditionals, relative clauses)",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d18-s1",
+   "days": [
+    18
+   ],
+   "sk": "S",
+   "label": "Voice mock Claude bilan · Part 1–3",
+   "sub": "15 daq · Claude ilovasida mikrofon · kamera yoqilgan, stol ortida",
+   "core": true
+  },
+  {
+   "k": "d18-s2",
+   "days": [
+    18
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "30 daq · Part 1: Shopping · Cue card: A time you were very busy",
+   "core": true
+  },
+  {
+   "k": "d18-s3",
+   "days": [
+    18
+   ],
+   "sk": "S",
+   "label": "Shadowing · Band 9 Speaking · Part 2",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d18-v0",
+   "days": [
+    18
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 19–20",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d18-x0",
+   "days": [
+    18
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Unit 9",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d18-x1",
+   "days": [
+    18
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d18-x2",
+   "days": [
+    18
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 10",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d18-x3",
+   "days": [
+    18
+   ],
+   "sk": "V",
+   "label": "Essential · Book 4 · Unit 28–30",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d18-x4",
+   "days": [
+    18
+   ],
+   "sk": "L",
+   "label": "Podcast · BBC · Ijtimoiy tarmoqlar",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d19-l0",
+   "days": [
+    19
+   ],
+   "sk": "L",
+   "label": "MCQ Trap · C19 T4 P3",
+   "sub": "25 daq · PDF'dagi navbatdagi qator",
+   "core": true
+  },
+  {
+   "k": "d19-l1",
+   "days": [
+    19
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C19 T1 P4",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d19-l2",
+   "days": [
+    19
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 3 · Act. 11–15",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d19-r0",
+   "days": [
+    19
+   ],
+   "sk": "R",
+   "label": "YNNG · Set 1 (yozuvchi fikri)",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d19-r1",
+   "days": [
+    19
+   ],
+   "sk": "R",
+   "label": "Completion · Summary (matndan) · Set 1",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d19-r2",
+   "days": [
+    19
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · ibora = ibora",
+   "core": true
+  },
+  {
+   "k": "d19-w0",
+   "days": [
+    19
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Map: joylashuv + o'zgarish",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d19-w1",
+   "days": [
+    19
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Map",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d19-w2",
+   "days": [
+    19
+   ],
+   "sk": "W",
+   "label": "Task 1 · Map · 20 daq",
+   "sub": "25 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d19-s0",
+   "days": [
+    19
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Lexical resource: idiom va collocation'lar",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d19-s1",
+   "days": [
+    19
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "35 daq · Part 1: Travel · Cue card: A website you use often",
+   "core": true
+  },
+  {
+   "k": "d19-s2",
+   "days": [
+    19
+   ],
+   "sk": "S",
+   "label": "Shadowing · BBC 6 Minute English",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d19-v0",
+   "days": [
+    19
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 21–22",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d19-x0",
+   "days": [
+    19
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Unit 10",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d19-x1",
+   "days": [
+    19
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d19-x2",
+   "days": [
+    19
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 11",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d19-x3",
+   "days": [
+    19
+   ],
+   "sk": "V",
+   "label": "Essential · Book 5 · Unit 1–3",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d19-x4",
+   "days": [
+    19
+   ],
+   "sk": "L",
+   "label": "Podcast · TED · Ta'lim",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d20-l0",
+   "days": [
+    20
+   ],
+   "sk": "L",
+   "label": "MCQ Trap · C18 T1 P2",
+   "sub": "25 daq · PDF'dagi navbatdagi qator",
+   "core": true
+  },
+  {
+   "k": "d20-l1",
+   "days": [
+    20
+   ],
+   "sk": "L",
+   "label": "Dictation + connected speech · C19 T1 P3",
+   "sub": "25 daq · Xatolar ostiga L/W/E/A/C · eng qiyin 3 gapni qo'shib aytib, 5 marta eshiting",
+   "core": true
+  },
+  {
+   "k": "d20-l2",
+   "days": [
+    20
+   ],
+   "sk": "L",
+   "label": "Strategies · Unit 3 · Act. 16–20",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d20-r0",
+   "days": [
+    20
+   ],
+   "sk": "R",
+   "label": "YNNG · Set 2",
+   "sub": "15 daq · Miqdor so'zlarini tagiga chizing",
+   "core": true
+  },
+  {
+   "k": "d20-r1",
+   "days": [
+    20
+   ],
+   "sk": "R",
+   "label": "Completion · Summary (ro'yxat) · Set 2",
+   "sub": "15 daq · So'z limiti + so'z turi",
+   "core": true
+  },
+  {
+   "k": "d20-r2",
+   "days": [
+    20
+   ],
+   "sk": "R",
+   "label": "Paraphrase · 10 juftlik",
+   "sub": "10 daq · ibora = ibora",
+   "core": true
+  },
+  {
+   "k": "d20-w0",
+   "days": [
+    20
+   ],
+   "sk": "W",
+   "label": "Writing handbook · Opinion essay (takror)",
+   "sub": "15 daq · Yozishdan oldin: tuzilma va iboralar",
+   "core": true
+  },
+  {
+   "k": "d20-w1",
+   "days": [
+    20
+   ],
+   "sk": "W",
+   "label": "Band 9 tahlili · Opinion",
+   "sub": "15 daq · Teskari reja + 3 tuzilma",
+   "core": true
+  },
+  {
+   "k": "d20-w2",
+   "days": [
+    20
+   ],
+   "sk": "W",
+   "label": "Task 2 · Opinion · Ish · 40 daq",
+   "sub": "45 daq · Claude'ga yuboring → baho",
+   "core": true
+  },
+  {
+   "k": "d20-s0",
+   "days": [
+    20
+   ],
+   "sk": "S",
+   "label": "Speaking handbook · Talaffuz: connected speech'ni o'zingiz ishlatish",
+   "sub": "15 daq",
+   "core": true
+  },
+  {
+   "k": "d20-s1",
+   "days": [
+    20
+   ],
+   "sk": "S",
+   "label": "Voice mock Claude bilan · Part 1–3",
+   "sub": "15 daq · Claude ilovasida mikrofon · kamera yoqilgan, stol ortida",
+   "core": true
+  },
+  {
+   "k": "d20-s2",
+   "days": [
+    20
+   ],
+   "sk": "S",
+   "label": "Cue card + Part 1 + Part 3",
+   "sub": "30 daq · Part 1: Phones · Cue card: A teacher who influenced you",
+   "core": true
+  },
+  {
+   "k": "d20-s3",
+   "days": [
+    20
+   ],
+   "sk": "S",
+   "label": "Shadowing · Band 9 Speaking · Part 3",
+   "sub": "15 daq · Endi 15 daqiqa",
+   "core": true
+  },
+  {
+   "k": "d20-v0",
+   "days": [
+    20
+   ],
+   "sk": "V",
+   "label": "Collocations · Unit 23–24",
+   "sub": "30 daq",
+   "core": true
+  },
+  {
+   "k": "d20-x0",
+   "days": [
+    20
+   ],
+   "sk": "V",
+   "label": "Vocabulary for IELTS · Takror · Unit 6–10",
+   "sub": "40 daq",
+   "core": false
+  },
+  {
+   "k": "d20-x1",
+   "days": [
+    20
+   ],
+   "sk": "R",
+   "label": "Reading an article · 1 maqola",
+   "sub": "15 daq",
+   "core": false
+  },
+  {
+   "k": "d20-x2",
+   "days": [
+    20
+   ],
+   "sk": "L",
+   "label": "Thematic · Test 12",
+   "sub": "50 daq · Vaqt yetmasa: faqat Part 2 + 3",
+   "core": false
+  },
+  {
+   "k": "d20-x3",
+   "days": [
+    20
+   ],
+   "sk": "V",
+   "label": "Essential · Book 5 · Unit 4–6",
+   "sub": "45 daq",
+   "core": false
+  },
+  {
+   "k": "d20-x4",
+   "days": [
+    20
+   ],
+   "sk": "L",
+   "label": "Podcast · TED · Texnologiya",
+   "sub": "15 daq · Yo'lda",
+   "core": false
+  },
+  {
+   "k": "d21-mock",
+   "days": [
+    21
+   ],
+   "sk": "T",
+   "label": "Mock 3 · 09:30 · L → R → W → S",
+   "sub": "Target: L 6.0 (24) · R 7.0 (30) · W 6.0 · S 5.5 · overall 6.0 · natijalarni Claude'ga",
+   "core": true
   }
  ],
  "wtasks": [
@@ -611,6 +1751,33 @@
    "sk": "",
    "label": "First full mock Sun 29 Nov, 09:30 + review",
    "sub": "Day 7"
+  },
+  {
+   "k": "w3-l",
+   "weeks": [
+    3
+   ],
+   "sk": "L",
+   "label": "Listening: 1 full test + 5 MCQ sets · dictation codes counted",
+   "sub": "Connected speech: which letter (L/W/E/A/C) is most frequent?"
+  },
+  {
+   "k": "w3-s",
+   "weeks": [
+    3
+   ],
+   "sk": "S",
+   "label": "Speaking: 3 voice mocks with Claude (Tue, Thu, Sat)",
+   "sub": "Camera on, timer, at a desk"
+  },
+  {
+   "k": "w3-w",
+   "weeks": [
+    3
+   ],
+   "sk": "W",
+   "label": "Writing: 3 reports (table, process, map) + 3 essays → Claude marks",
+   "sub": "Problem/solution, two-part, opinion"
   }
  ],
  "weeks": [
@@ -649,12 +1816,18 @@
   },
   {
    "w": 3,
-   "name": "Speed",
-   "line": "Timed sections: Reading in 60, Listening in one play",
+   "name": "Speech + confidence",
+   "line": "Listening: connected speech (dictation codes L/W/E/A/C, shadowing 15 min) · Speaking: 3 voice mocks with Claude",
    "focus": [
     "L",
-    "R"
-   ]
+    "S"
+   ],
+   "mock": {
+    "R": 7,
+    "L": 6,
+    "W": 6,
+    "S": 5.5
+   }
   },
   {
    "w": 4,
